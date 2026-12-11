@@ -301,7 +301,7 @@ wheels = [
 
 [[package]]
 name = "fastapi-startkit"
-version = "0.55.0"
+version = "0.78.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cleo" },
@@ -311,10 +311,11 @@ dependencies = [
     { name = "pendulum" },
     { name = "pydantic" },
     { name = "requests" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cd/4b/8493da26a3aa257f0dba55ac543b2574d831a38ccec5cfb5c8198ab41e4e/fastapi_startkit-0.55.0.tar.gz", hash = "sha256:7dc9cb793d6e3029a2a452ed69323dccb598d79489167cb7fbc02d514bb861b2", size = 205370, upload-time = "2026-09-06T01:00:26.863Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/15/29649624a484b45ddd51215bf252549a60a72d6247cadc0d70dce6a270f2/fastapi_startkit-0.78.2.tar.gz", hash = "sha256:1f527217edbec9ba4d3c028abf9e20d7288ce4abefcec1002a47c7090ddf2cab", size = 316443, upload-time = "2026-12-10T11:43:28.81Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/66/d5277d1aa49ed696fba91e8554bf0b3eb18b141d91e4fbcb23ef57f67288/fastapi_startkit-0.55.0-py3-none-any.whl", hash = "sha256:e485ba67a21132b067c74e689fb272577a4c4e1aebd5ff7c245529ccff20f9e7", size = 342386, upload-time = "2026-09-06T01:00:25.553Z" },
+    { url = "https://files.pythonhosted.org/packages/0f/c2/406b7e2daf3def84c414c059c936c52a3c7c5f8887a4867b1a1db176e120/fastapi_startkit-0.78.2-py3-none-any.whl", hash = "sha256:3289b5e45d3aa442bde629b623323f854bb568322bf4fef5493b86feca3e5951", size = 512300, upload-time = "2026-12-10T11:43:27.527Z" },
 ]
 
 [package.optional-dependencies]
@@ -324,6 +325,7 @@ database = [
 ]
 fastapi = [
     { name = "fastapi", extra = ["standard"] },
+    { name = "httpx" },
     { name = "itsdangerous" },
 ]
 sqlite = [
@@ -335,7 +337,6 @@ name = "fastapi-startkit-application"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "cleo" },
     { name = "fastapi-startkit", extra = ["database", "fastapi", "sqlite"] },
 ]
 
@@ -348,10 +349,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "cleo", specifier = ">=2.1.0" },
-    { name = "fastapi-startkit", extras = ["database", "fastapi", "sqlite"], specifier = "==0.55.0" },
-]
+requires-dist = [{ name = "fastapi-startkit", extras = ["database", "fastapi", "sqlite"], specifier = "==0.78.2" }]
 
 [package.metadata.requires-dev]
 dev = [
