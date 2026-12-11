@@ -1,8 +1,7 @@
-from fastapi import APIRouter
+from app.http.controllers.home_controller import HomeController
+from fastapi_startkit.fastapi import Router
 
-api = APIRouter()
-
-
-@api.get("/")
-async def index():
-    return {"message": "Hello from FastAPI!"}
+controller = HomeController()
+router = Router()
+router.get("/", controller.index)
+router.get("/health", controller.health)
