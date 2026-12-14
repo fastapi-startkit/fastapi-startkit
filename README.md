@@ -14,6 +14,8 @@
     <a href="LICENSE"><img src="https://img.shields.io/pypi/l/fastapi-startkit.svg" alt="License"></a>
 </p>
 
+> FastAPI is a registered trademark of Sebastián Ramírez (`@tiangolo`). This is an independent community project and is not affiliated with, endorsed by, or sponsored by FastAPI or FastAPI Labs.
+
 ## Introduction
 
 FastAPI Startkit is a modular, provider-driven framework for building async Python web applications with FastAPI. It brings an IoC service container, dataclass configuration, an async-first ORM, facades, a Cleo-powered `artisan` console, and Vite/Inertia frontend integration together into a single cohesive foundation.
